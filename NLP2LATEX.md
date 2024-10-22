@@ -11,8 +11,8 @@ Our mission is to provide a tool that increases productivity while maintaining d
 
 #Key Questions:
 
-How can we balance high output accuracy with ethical data handling?
-How can our tool enhance the productivity of users without compromising privacy?
+How can we balance high output accuracy with ethical data handling? 
+How can our tool enhance the productivity of users without compromising privacy? 
 What sustainable practices can we implement to ensure long-term innovation and trust?
 
 # C. Strategy with Ethical Impacts AND Ethical Safeguards
