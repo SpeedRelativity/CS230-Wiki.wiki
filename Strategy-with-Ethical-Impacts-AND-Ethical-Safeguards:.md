@@ -4,7 +4,7 @@ OKR 1: Make Solar Solutions Affordable
 
 1.C.1: Create solar products that are 20% cheaper than current options within three years.
 
-1.C.2: Metrics:
+1.C.2: Metrics: 
 Pilot program in three low-income communities in 18 months.
 Customer satisfaction score of 90% or higher in these areas.
 Partner with local organizations for installations and workshops.
