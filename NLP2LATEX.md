@@ -14,11 +14,11 @@ This idea came from my personal struggles formatting LaTeX documents.
 Our mission is to provide a tool that increases productivity while maintaining data privacy.
 
 
-#Key Questions:
+# Key Questions:
 
-How can we balance high output accuracy with ethical data handling? 
-How can our tool enhance the productivity of users without compromising privacy? 
-What sustainable practices can we implement to ensure long-term innovation and trust?
+1. How can we balance high output accuracy with ethical data handling? 
+2. How can our tool enhance the productivity of users without compromising privacy? 
+3. What sustainable practices can we implement to ensure long-term innovation and trust?
 
 # C. Strategy with Ethical Impacts AND Ethical Safeguards
 
