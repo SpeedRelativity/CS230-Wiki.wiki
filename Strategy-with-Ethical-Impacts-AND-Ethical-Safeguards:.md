@@ -29,11 +29,14 @@ Involve diverse users during product development.
 OKR 3: Community Education Program
 
 1.C.1: Launch a solar energy education program in five communities annually.
+
 1.C.2: Metrics:
 Partner with local schools and community centers.
 Reach 2,000 people via workshops annually.
 Measure program effectiveness through surveys.
+
 1.C.3: Ethical Impact(s):
 Risk of making content too technical or irrelevant for the audience.
+
 1.C.4: Ethical Safeguards:
 Collaborate with community leaders to tailor educational materials.
