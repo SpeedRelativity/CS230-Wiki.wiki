@@ -37,3 +37,27 @@ User Consent: Users might unknowingly provide consent if the policy is too compl
 | Users         | Low            | High         | Mid                        |
 | Institutions  | Mid            | Low          | Mid                        |
 | Company       | High           | Low          | Mid                        |
+
+
+
+For the users, the financial risk for users is low, as the app will probably use a small fee or a free model. The privacy risk is high because sensitive academic work could be exposed if there’s a data breach. Conflicting interest risks are moderate level because users may want privacy but our company may also want to collect data to improve our technology.
+
+For the company, the financial risk for the company is high, as reputational damage or data leaks could result in lower number of users and legal claims. Privacy risks for the company are low since we use encrypted data.  Conflicting interests arise if monetizing user data conflicts with ensuring privacy. We can’t sell their data.
+
+For the institutions, financial risks are low-moderate as their budgets could be affected due to privacy concerns, their privacy risks should be low as large institutions have their own security and other tech involved. Conflicting interests are moderate, as educational institutions may demand more control over data than your company is willing to provide.
+
+Safeguards:
+
+One easy way to battle data privacy is  by giving clear user privacy and policy selection options. [2] This is seen on every site. We would let them know that we collect cookies, user data, etc. and they can choose to opt-out of it. Make them agree to terms of policy as to not fall into any legal issues and have a very transparent policy page on our webpage. [2]Our developers along with data ethics professionals could handle this safeguard implementation. 
+Another way is by collecting only the data necessary [1] for the functioning of your product, reducing exposure in case of a breach.
+
+Another easy way to prevent data privacy issues is to anonymize the data. This ensures that even if a data breach were to occur, nobody would know whose data it is. We also encrypt our data to prevent any unauthorized access. Our team of developers would integrate this feature into our software.
+
+Additionally, we could implement strict access controls [1], ensuring only authorized people can access sensitive data.
+
+If we see no complaints from the users regarding the policies and no data leakage then we can conclude that these safeguards work.
+
+Reference:
+Customer Data Protection: A Marketer’s Guide to Securing User Data, Segment.com
+Customer Data Privacy: 10 Non-Negotiable Best Practices to Protect Your Business, Wordstream.com
+
