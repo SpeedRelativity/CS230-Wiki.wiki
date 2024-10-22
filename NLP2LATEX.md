@@ -32,3 +32,16 @@ Accuracy Goal: Relying on limited datasets may lead to biased AI performance, re
 User Growth: Aggressive user acquisition campaigns may pressure users into accepting terms without fully understanding privacy implications.
 User Consent: Users might unknowingly provide consent if the policy is too complex or hidden, risking ethical transparency.
 
+
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-d4e2c36d-7fff-afc0-2b86-0cf43220a496"><div dir="ltr" style="margin-left:0pt;" align="left">
+Stakeholder | Financial Risk | Privacy Risk | Conflicting Interest RIsk
+-- | -- | -- | --
+Users | Low | High | Mid
+Institutions | Mid | Low | Mid
+Company | High | Low | Mid
+
+</div><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:11pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">For the users, the financial risk for users is low, as the app will probably use a small fee or a free </span></p></b><br class="Apple-interchange-newline"><!--EndFragment-->
+</body>
+</html>
