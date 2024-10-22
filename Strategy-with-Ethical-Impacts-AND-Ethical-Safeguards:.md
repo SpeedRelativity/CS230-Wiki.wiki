@@ -1,6 +1,6 @@
 Strategy with Ethical Impacts AND Ethical Safeguards -
 
-OKR 1: Make Solar Solutions Affordable
+**OKR 1: Make Solar Solutions Affordable**
 
 1.C.1: Create solar products that are 20% cheaper than current options within three years.
 
@@ -17,7 +17,7 @@ Risk of using cheap labor or subpar materials.
 Implement strict quality checks.
 Ensure materials are ethically sourced.
 
-OKR 2: Boost Energy Efficiency
+**OKR 2: Boost Energy Efficiency**
 
 1.C.1: Improve energy efficiency of solar products by 15% within two years.
 
@@ -32,7 +32,7 @@ Efficiency focus may compromise user experience and accessibility.
 1.C.4: Ethical Safeguards:
 Involve diverse users during product development.
 
-OKR 3: Community Education Program
+**OKR 3: Community Education Program**
 
 1.C.1: Launch a solar energy education program in five communities annually.
 
