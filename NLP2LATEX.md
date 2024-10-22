@@ -1,5 +1,10 @@
 # Introduction.
 
+NLP2LATEX is a software company which aims to develop an AI driven app that helps convert natural language into LaTeX formatted documents in real time. The purpose is to help streamline the process of writing technical and research papers easily, and even doing mathematics homework with all their symbols and formatting easily, without having to learn LaTeX coding from scratch as it has a learning curve and takes a while to get used to. I plan to make this app available on desktop computers only due to the majority of its users being on desktop.
+
+My stakeholders will include students, educators, researchers, universities, and educational platforms that want to integrate the software in their daily lives or their learning platforms in schools to enhance studies and research productivity. The app’s computation primarily occurs on their device for fast, real-time processing, while complex tasks will be sent to secure cloud servers for more advanced formatting and faster outputs. All user data such as text inputs will be stored temporarily and encrypted on servers to ensure privacy.
+
+# Brief Description
 NLP2LATEX aims to streamline the creation of technical documents by offering an AI-powered app that converts natural language input into LaTeX code in real-time. The goal is to make technical writing more accessible, reducing the learning curve associated with LaTeX, and helping users focus on their content rather than formatting.
 
 # Idea Origination:
