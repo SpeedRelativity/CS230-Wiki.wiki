@@ -31,11 +31,11 @@ Include a disclaimer in the app reminding users to review generated LaTeX for ac
 
 ## OKR 2: Achieve a 75% user retention rate by the end of year 4.
 ### 1.C.1
-Make it extremely simple and familiar with already used tools like Google Docs, Word and Notepad.
+Make it extremely simple and familiar with already used tools like Google Docs, Word and Notepad. Users who already use this app will find no trouble using it, and if it simplifies the troubles of inputting mathematical symbols then people will prefer to use this app.
 ### 1.C.2
-Measure retention by tracking the percentage of users who return to the app within 30 days, 60 days, and 90 days.
+Measure retention by tracking the percentage of users who return to the app within 30 days, 60 days, and 90 days. This range gives us a good estimate of retention. And we can update the app and track new data throughout the year.
 ### 1.C.3
-Retention tracking requires data collection which might bring up privacy issues with users.
+Retention tracking requires data collection which might bring up privacy issues with users. We would need to include this in the privacy policy and make sure it aligns with the standard market policies.
 ### 1.C.4
 Implement privacy first policies. We will anonymize the data making sure no sensitive information about any user is leaked.
 
