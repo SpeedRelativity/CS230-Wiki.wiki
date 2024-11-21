@@ -49,6 +49,13 @@ One ethical downside is the unequal access, since we are prioritizing regions wi
 ### 1.C.4
 Conduct pilot testing with native speakers before full language rollouts and make sure the translations are accurate. Even though this is a technical document and will be mostly used for mathematics and other scientific use age we don't want any ethical troubles, so accurate translations are very important.
 
+| Stakeholder       | Financial Risk | Privacy Risk | Conflicting Interest Risk |
+|-------------------|----------------|--------------|---------------------------|
+| **Users**         | Low            | High         | Mid                       |
+| **Institutions**  | Mid            | Low          | Mid                       |
+| **Company**       | High           | Low          | Mid                       |
+
+
 Item 2: Cultural Policy
 
 A. Core Values
