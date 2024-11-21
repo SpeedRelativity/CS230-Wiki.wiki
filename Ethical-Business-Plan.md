@@ -56,6 +56,16 @@ Conduct pilot testing with native speakers before full language rollouts and mak
 | **Company**       | High           | Low          | Mid                       |
 
 
+**Users**
+For users, the financial risk is low as LatexHero is designed to be affordable or free for individual use, making it accessible to a broad audience without causing significant financial burden. However, the privacy risk is high because the app processes user input in real-time and tracks retention data, which could expose sensitive information. The conflicting interest risk is moderate since users might blindly trust the AI-generated LaTeX code, potentially leading to errors.
+ 
+**Institutions**
+For institutions, the financial risk is moderate because they might incur costs for adopting the tool at scale, integrating it into their workflows, or training staff to use it. However, the privacy risk is low as institutions use non-sensitive data, and anonymized data collection reduces exposure. The conflicting interest risk is moderate because institutions may prioritize efficiency over ethical considerations.
+
+**Company**
+For the company, the financial risk is high due to the significant investment required to develop and refine the AI model. The privacy risk is low as the company can implement privacy-first policies, ensuring that sensitive user data is not leaked or misused. The conflicting interest risk is moderate since prioritizing high-demand regions and languages for rollout may lead to criticism for neglecting underserved groups.
+
+
 Item 2: Cultural Policy
 
 A. Core Values
