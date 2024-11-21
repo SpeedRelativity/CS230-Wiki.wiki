@@ -67,7 +67,7 @@ For institutions, the financial risk is moderate because they might incur costs 
 For the company, the financial risk is high due to the significant investment required to develop and refine the AI model. The privacy risk is low as the company can implement privacy-first policies, ensuring that sensitive user data is not leaked or misused. The conflicting interest risk is moderate since prioritizing high-demand regions and languages for rollout may lead to criticism for neglecting underserved groups.
 
 
-# Item 2: Cultural Policy
+# 2. Cultural Policy
 
 ## A. Core Values
 
