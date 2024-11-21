@@ -52,10 +52,13 @@ Conduct pilot testing with native speakers before full language rollouts and mak
 Item 2: Cultural Policy
 
 A. Core Values
+
 We at LatexHero value accessibility, innovation, and efficiency. Our company goal is to streamline and make technical writing inclusive with ease of access to everyone. LatexHero is made in mind to rid the struggles of learning LaTeX code in order to simplify creating and formatting documents. Of course, LatexHero will be a user-centric design, as it is solely based on helping and improving the user's technical documentation and reliably simplifying the complex side of things for them all with our efficient AI. AI may be seen as controversial, but transparency, user empowerment, and privacy are our main priorities at LatexHero, we want to enhance our user's work without any thought of insecurity.
 
 B. Motivation
+
 We love creating solutions that empower users to focus on their content rather than technical formatting. Witnessing users effortlessly craft complex documents motivates us to constantly innovate and refine our tools. Although, we do have certain concerns such as loss of trust due to errors with the AI or miscommunication with how our AI operates. Ensuring LatexHero remains reliable, ethical, and transparent in its approach is a driving force behind our culture and product development.
 
 C. Summary
+
 Efficiency. Innovation. Accessibility. User-Centric Excellence.
